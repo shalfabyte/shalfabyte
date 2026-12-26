@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://shalfabyte.github.io/shalfabyte/sitemap.xml
