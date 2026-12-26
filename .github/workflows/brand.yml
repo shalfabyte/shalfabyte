@@ -1,0 +1,19 @@
+name: brand
+on: [push]
+permissions:
+  contents: write
+jobs:
+  brand:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: apply mark
+        run: |
+          python3 .github/brand.py
+          git config user.name "ShalfaByte"
+          git config user.email "shalfabyte@gmail.com"
+          git rm -q .github/brand.py
+          git rm -q .github/workflows/brand.yml
+          git add -A
+          git commit -m "Apply approved ShalfaByte mark to header, footer, hero and icons" || true
+          git push
