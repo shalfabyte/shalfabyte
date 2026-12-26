@@ -179,7 +179,6 @@ p{margin:0}
 @media(max-width:860px){.product-hero{grid-template-columns:1fr}}
 
 /* approved brand mark */
-.brand-mark{width:auto;height:30px;border-radius:0;background:none;display:block}
-.site-footer .brand-mark{height:32px;background:none}
-.brand-badge{background:var(--green);overflow:hidden;padding:0}
-.brand-badge img{width:100%;height:100%;object-fit:cover;display:block}
+.brand-mark,.site-footer .brand-mark{width:33px;height:30px;border-radius:0;background:url(logo-mark.png) center/contain no-repeat;background-color:transparent}
+.brand-mark i,.brand-badge i{display:none}
+.brand-badge{background:url(icon.png) center/cover no-repeat;border-radius:18px}
