@@ -174,6 +174,7 @@ p{margin:0}
 .crumb a{color:var(--ink-soft);text-decoration:none}
 .crumb a:hover{text-decoration:underline}
 .product-hero{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(24px,4vw,52px);align-items:center;padding-block:clamp(26px,4vw,48px)}
+.product-hero.solo{grid-template-columns:1fr;max-width:760px}
 .product-hero h1{font-size:clamp(1.7rem,3.6vw,2.3rem);font-weight:700;letter-spacing:-.02em}
 .product-hero .actions{margin-top:22px}
 @media(max-width:860px){.product-hero{grid-template-columns:1fr}}
