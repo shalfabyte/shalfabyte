@@ -37,4 +37,40 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://shalfabyte.github.io/shalfabyte/en/qibla/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://shalfabyte.github.io/shalfabyte/qibla/"/>
   </url>
+  <url>
+    <loc>https://shalfabyte.github.io/shalfabyte/mawaqit/</loc>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://shalfabyte.github.io/shalfabyte/mawaqit/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://shalfabyte.github.io/shalfabyte/en/mawaqit/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://shalfabyte.github.io/shalfabyte/mawaqit/"/>
+  </url>
+  <url>
+    <loc>https://shalfabyte.github.io/shalfabyte/en/mawaqit/</loc>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://shalfabyte.github.io/shalfabyte/en/mawaqit/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://shalfabyte.github.io/shalfabyte/en/mawaqit/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://shalfabyte.github.io/shalfabyte/en/mawaqit/"/>
+  </url>
+  <url>
+    <loc>https://shalfabyte.github.io/shalfabyte/blog/</loc>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://shalfabyte.github.io/shalfabyte/blog/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://shalfabyte.github.io/shalfabyte/en/blog/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://shalfabyte.github.io/shalfabyte/blog/"/>
+  </url>
+  <url>
+    <loc>https://shalfabyte.github.io/shalfabyte/en/blog/</loc>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://shalfabyte.github.io/shalfabyte/en/blog/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://shalfabyte.github.io/shalfabyte/en/blog/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://shalfabyte.github.io/shalfabyte/en/blog/"/>
+  </url>
 </urlset>
