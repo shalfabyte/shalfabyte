@@ -239,11 +239,12 @@
 </ul>
     </div>
     <div class="copyright">
-      <span>© 2026 ShalfaByte</span>
+      <span>© <span class="yr">2026</span> ShalfaByte</span>
       <span class="en">shalfabyte.github.io/shalfabyte</span>
     </div>
   </div>
 </footer>
 
+<script>document.querySelectorAll(".yr").forEach(function(e){e.textContent=new Date().getFullYear();});</script>
 </body>
 </html>
