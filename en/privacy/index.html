@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Privacy policy — Muslim Qibla | ShalfaByte</title>
-<meta name="description" content="A blunt privacy policy: what stays on your device, what leaves it and to which kinds of service, and what we never collect. Version 4.4.0, 27 December 2026.">
+<meta name="description" content="A blunt privacy policy: what stays on your device, what leaves it and to which kinds of service, and what we never collect. Version 5.0.0, 31 December 2026.">
 <link rel="canonical" href="https://shalfabyte.github.io/shalfabyte/en/privacy/">
 <link rel="alternate" hreflang="ar" href="https://shalfabyte.github.io/shalfabyte/privacy/">
 <link rel="alternate" hreflang="en" href="https://shalfabyte.github.io/shalfabyte/en/privacy/">
@@ -78,12 +78,11 @@
   <div class="wrap"><p class="crumb"><a href="../">ShalfaByte</a> / Privacy policy</p></div>
   <section class="section">
     <div class="wrap prose">
-<p class="meta">
 <h1>Privacy Policy</h1>
-<p class="meta">Muslim Qibla · ShalfaByte
-<p class="meta">Version 4.4.0 — Last updated: 27 December 2026
-<p>Applies to the ShalfaByte site (shalfabyte.blogspot.com), the app site (qiblamuslim.blogspot.com), and the Muslim Qibla Android app, version 4.4.0. The <a href="../terms/">terms of use</a> apply alongside it.</p>
-<p><b>In short:</b> no ads, no tracking, no selling of data. The app works fully without an account, and signing in with a Google account is optional. The Qibla direction and prayer times are calculated on your device; your coordinates go to the specific kinds of service set out in section 4; and a support report is sent only when you press "Send report" yourself.</p>
+<div class="date">Muslim Qibla · ShalfaByte</div>
+<div class="date">Version <span class="pv-fixed">5.0.0</span> — Last updated: 31 December 2026</div>
+<p>Applies to the ShalfaByte site (shalfabyte.blogspot.com), the app site (qiblamuslim.blogspot.com), and the Muslim Qibla Android app, version <span class="pv-fixed">5.0.0</span>. The <a href="terms.html">terms of use</a> apply alongside it.</p>
+<p><b>In short:</b> no ads, no tracking, no selling of data. The app works fully without an account. The Qibla direction and prayer times are calculated on your device; your coordinates go to the specific kinds of service set out in section 4; and a support report is sent only when you press "Send report" yourself.</p>
 <h2>1. Who we are</h2>
 <p>ShalfaByte is an independent project run by Mohamed Khaled, who is responsible for the data described in this policy. The site currently shows one app, Muslim Qibla. When we publish a new product, its page will say what it collects and we will update this policy.</p>
 <p>For anything privacy-related: shalfabyte@gmail.com, <a href="https://t.me/shalfa_byte" rel="noopener">@shalfa_byte</a> on Telegram. We reply within 30 days at most.</p>
@@ -93,7 +92,7 @@
 <li><b>Prayer times:</b> calculated inside the app on your device, with an online prayer-time service used to fetch times and compare them against the local calculation. The local calculation is the basis, and prayer times keep working without a connection.</li>
 <li><b>Settings:</b> language, theme, calculation method, notifications and saved adhkar are stored inside the app on your device. We cannot access them, and uninstalling the app deletes them.</li>
 <li><b>Notifications:</b> scheduled on your device. No server sends prayer alerts.</li>
-<li><b>Content:</b> the Quran, hadith, adhkar and the names of Allah are shipped with the app and read from your device.</li>
+<li><b>Content:</b> the Quran, hadith, adhkar, the names of Allah and the bundled translations are shipped with the app and read from your device. Four things only are fetched from the services named in section 4 when needed: the recitation audio for an ayah, the tafsir, an ayah's translation, and the mushaf page images. Mushaf pages you download are stored on your device and read without a connection.</li>
 <li>The Islamic Assistant answers from content built into the app, and your questions are never sent to any party.</li>
 <li><b>One exception, stated plainly:</b> your coordinates go to the kinds of service set out in section 4 to perform specific functions. They are not sent to us.</li>
 </ul>
@@ -108,37 +107,42 @@
 <li>You can refuse any permission in your device settings. Refusing location turns off automatic positioning and leaves manual city selection; refusing notifications cancels alerts only.</li>
 </ul>
 <h2>4. What leaves your device, and where it goes</h2>
-<li>The app sends nothing to our servers. It sends requests directly to outside services, and each service sees only its own request.</li>
+<li>The app sends nothing to our servers. It sends requests directly to the outside services named below, and each service sees only its own request. We name each one by name and domain so you can check it yourself.</li>
 <li>Every network request necessarily carries your IP address; what we list for each kind of service is what the app adds on top of that.</li>
 <p><b>Prayer times:</b></p>
-<li>An online prayer-time service. Sends: coordinates, date, calculation method.</li>
+<li><b>AlAdhan</b> — api.aladhan.com: sends coordinates, date and calculation method.</li>
 <p><b>Location and city:</b></p>
-<li>A service that turns coordinates into a city name. Sends: coordinates.</li>
-<li>Services that estimate your country or city from your IP address when location is unavailable. Sends: your IP address.</li>
-<p><b>Content:</b></p>
-<li>Services that download Quran translations, hadith texts, Quran pages and additional Islamic material. Sends: the requested file and language, or the requested page.</li>
-<li>A font service. Sends: browser details.</li>
+<li><b>OpenStreetMap Nominatim</b> — nominatim.openstreetmap.org: sends coordinates to turn them into a city name.</li>
+<li><b>BigDataCloud</b> — api.bigdatacloud.net: sends coordinates, as a fallback for the city and country name.</li>
+<li><b>ipwho.is</b>, <b>ipinfo.io</b>, <b>ipapi.co</b> and <b>ip-api.com</b>: send your IP address to estimate your country or city approximately; used only when you have not granted location permission.</li>
+<p><b>Quran content:</b></p>
+<li><b>everyayah.com</b> — recitation audio: sends the reciter's name, the surah number and the ayah number, and downloads that ayah's audio file when you play it. The audio is not bundled with the app.</li>
+<li><b>api.quran.com</b> — tafsir: sends the ayah or page number and the id of the tafsir you asked for.</li>
+<li><b>cdn.jsdelivr.net</b> — mushaf page images and tafsir files: sends the page number to download its image, and the path of the tafsir file when you request it. Pages you download are stored on your device.</li>
+<li><b>api.alquran.cloud</b> and <b>quranenc.com</b> — ayah translation: send the ayah number and the translation id, to fetch the translation when you choose one.</li>
+<p><b>Fonts:</b></p>
+<li><b>fonts.googleapis.com</b>: sends browser details, when you turn on a theme that needs an extra font.</li>
 <p><b>Weather, mosques and time:</b></p>
-<li>A weather service. Sends: coordinates.</li>
-<li>A service that finds nearby mosques. Sends: coordinates and search radius.</li>
-<li>A time and time-zone service. Sends: your IP address.</li>
+<li><b>api.open-meteo.com</b> — weather data: sends coordinates.</li>
+<li><b>Overpass API</b> — overpass-api.de: sends coordinates and the search radius, only when you press the nearest-mosque button.</li>
+<li><b>timeapi.io</b> — time zone: sends coordinates.</li>
 <p><b>Updates:</b></p>
-<li>The code-hosting service the app is downloaded from. Sends: your current version number.</li>
+<li><b>GitHub</b> — api.github.com: sends your current version number, to check for a newer release and download the update.</li>
 <li>The app's listing page on a software store: downloading from there is governed by that store's policy.</li>
 <p><b>Support:</b></p>
-<li>A cloud service that receives support reports; see section 5.</li>
+<li><b>Google Firebase</b> — www.gstatic.com and firestore.googleapis.com: receives your support report when you send it; see section 5.</li>
 <p><b>Maps:</b></p>
-<li>We do not connect to any maps service. The "nearest mosque" button opens a link in your browser, and that request comes from the browser, not the app.</li>
+<li>We do not show a map inside the app and do not connect to any maps service to display one. The "nearest mosque" button searches from inside the app through an open mosque-data service (listed above) and sends the coordinates and the search radius; if it finds nothing it opens a search link in your browser, and that request comes from the browser, not the app.</li>
 <p><b>What you send yourself:</b></p>
 <li>A support report, by pressing the send button.</li>
 <li>A message on Telegram, WhatsApp or email: your message and the account id you sent it from reach us, and we use them only to reply.</li>
-<p><b>Sign-in (optional):</b></p>
-<li>If you sign in with a Google account, your settings and progress are stored in Firebase from Google under your account, and nothing else is stored there.</li>
+<p><b>Account:</b></p>
+<li>No account is required, and everything you set in the app stays on your device.</li>
 <h2>5. Support reports</h2>
-<p>When you press "Send report", the app sends to a cloud service for support reports: the text you wrote, your email address if you choose to write one, the time of sending, the app version, and your operating system. Nothing is sent before you press the button. This data is used only to reply to you and fix the problem.</p>
+<p>When you press "Send report", the app sends to a cloud service for support reports: the text you wrote, your email address if you choose to write one, the time of sending, the app version, the report status, and an anonymous identifier for the report that does not identify you. Nothing is sent before you press the button. This data is used only to reply to you and fix the problem. To send a report the app creates an anonymous sign-in, with no email and no password, and writes the report to a cloud database; that anonymous identifier is used for nothing else.</p>
 <h2>6. What we never collect</h2>
 <ul>
-<li>No account is required and there is no password. Signing in with a Google account is optional, and the app works fully without it.</li>
+<li>No account is required and there is no password, and the app works fully without one.</li>
 <li>No name, email address or phone number, unless you write one yourself in a support report.</li>
 <li>No advertising ID and no device ID for tracking.</li>
 <li>No usage analytics and no behavioural tracking.</li>
@@ -178,11 +182,27 @@
 <p>Both sites run over HTTPS. The app does not send your data to servers of ours, because what concerns you stays on your device. No system on the internet is 100% secure, but we keep the minimum: a support report you wrote yourself.</p>
 <h2>14. Changes to this policy</h2>
 <p>When anything changes we publish a new version on this page, update the version number and the last-updated date at the top, and explain the substantive change on the page itself. The version published here is the one in force.</p>
+<p><b>Change of 31 December 2026:</b> section 4 now names every service the app contacts, with its domain and what is sent to it, instead of describing them in general terms. Section 2 was corrected: the bundled content is no longer described as all local, because recitation, tafsir, ayah translation and mushaf pages are fetched from outside services.</p>
 <h2>15. Contact</h2>
 <p>shalfabyte@gmail.com · <a href="https://t.me/shalfa_byte" rel="noopener">@shalfa_byte</a> on Telegram</p>
-<a>← رجوع لصفحة التطبيق</a>
-</body>
-</html>
+</div>
+
+<a class="back" href="./">← رجوع لصفحة التطبيق</a>
+</div>
+
+<script>
+(function(){
+  fetch('https://api.github.com/repos/shalfabyte/Qibla-Muslim/releases/latest',{headers:{'Accept':'application/vnd.github+json'}})
+    .then(function(r){return r.ok?r.json():null})
+    .then(function(d){
+      if(!d||!d.tag_name) return;
+      var v=String(d.tag_name).replace(/^v/i,'');
+      var els=document.querySelectorAll('.pv');
+      for(var i=0;i<els.length;i++) els[i].textContent=v;
+    })
+    .catch(function(){});
+})();
+</script>
     </div>
   </section>
 </main></main>
@@ -206,11 +226,12 @@
 </ul>
     </div>
     <div class="copyright">
-      <span>© 2026 ShalfaByte</span>
+      <span>© <span class="yr">2026</span> ShalfaByte</span>
       <span class="en">shalfabyte.github.io/shalfabyte</span>
     </div>
   </div>
 </footer>
 
+<script>document.querySelectorAll('.yr').forEach(function(e){e.textContent=new Date().getFullYear();});</script>
 </body>
 </html>
